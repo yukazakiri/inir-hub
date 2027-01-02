@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:13:35Z",
+ "generated": "2027-01-02T11:46:36Z",
  "items": {
   "afterglyph": {
    "downloads": 1,
@@ -13,7 +13,7 @@
   },
   "airisu": {
    "downloads": 1,
-   "installs": 1484,
+   "installs": 1482,
    "up": 19,
    "down": 0,
    "reactions": {
@@ -39,7 +39,7 @@
   },
   "display-projection": {
    "downloads": 0,
-   "installs": 672,
+   "installs": 669,
    "up": 9,
    "down": 0,
    "reactions": {
@@ -49,13 +49,13 @@
   },
   "excalidraw": {
    "downloads": 1,
-   "installs": 162,
+   "installs": 163,
    "up": 4,
    "down": 0
   },
   "fastfetch": {
    "downloads": 1,
-   "installs": 1607,
+   "installs": 1608,
    "up": 10,
    "down": 1,
    "reactions": {
@@ -64,7 +64,7 @@
   },
   "ii": {
    "downloads": 1,
-   "installs": 3432,
+   "installs": 3493,
    "up": 14,
    "down": 0
   },
@@ -76,25 +76,25 @@
   },
   "inir-docker": {
    "downloads": 1,
-   "installs": 218,
+   "installs": 219,
    "up": 3,
    "down": 0
   },
   "inircam": {
    "downloads": 1,
-   "installs": 929,
+   "installs": 926,
    "up": 7,
    "down": 0
   },
   "inircam-widget": {
    "downloads": 0,
-   "installs": 110,
+   "installs": 109,
    "up": 0,
    "down": 0
   },
   "inirconnect": {
    "downloads": 0,
-   "installs": 933,
+   "installs": 934,
    "up": 14,
    "down": 2,
    "reactions": {
@@ -103,24 +103,24 @@
   },
   "inknotes": {
    "downloads": 0,
-   "installs": 531,
+   "installs": 528,
    "up": 3,
    "down": 0
   },
   "iris": {
    "downloads": 1,
-   "installs": 3387,
-   "up": 22,
+   "installs": 3447,
+   "up": 23,
    "down": 0,
    "reactions": {
-    "❤️": 16,
+    "❤️": 17,
     "🏊": 1,
-    "🫃": 19
+    "🫃": 20
    }
   },
   "media-corner": {
    "downloads": 1,
-   "installs": 1135,
+   "installs": 1133,
    "up": 6,
    "down": 4,
    "reactions": {
@@ -144,7 +144,7 @@
   },
   "presets": {
    "downloads": 0,
-   "installs": 541,
+   "installs": 538,
    "up": 2,
    "down": 0
   },
@@ -168,7 +168,7 @@
   },
   "rmpc": {
    "downloads": 0,
-   "installs": 641,
+   "installs": 639,
    "up": 2,
    "down": 0,
    "reactions": {
@@ -189,19 +189,19 @@
   },
   "video-editor": {
    "downloads": 0,
-   "installs": 760,
+   "installs": 756,
    "up": 5,
    "down": 0
   },
   "vinyl-player": {
    "downloads": 0,
-   "installs": 386,
+   "installs": 388,
    "up": 6,
    "down": 0
   },
   "waffle": {
    "downloads": 1,
-   "installs": 3321,
+   "installs": 3382,
    "up": 3,
    "down": 0
   }
